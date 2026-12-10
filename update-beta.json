@@ -1,0 +1,211 @@
+{
+  "v": 1,
+  "latest": "2.1.0",
+  "versions": [
+    {
+      "version": "2.1.0",
+      "date": "2026-12-10T22:33:49.224Z",
+      "level": "important",
+      "force": false,
+      "notes": {
+        "zh-TW": "Mocha 2.1 RC（搶先版）：桌面歌詞變成迷你播放頁（可拖、透明度、對齊）、真的會撕的保護膜、播放頁自動變暗與頂部按鈕自選、視窗變窄每個畫面都換排法、整個軟體圓角和動畫統一、頂部小播放器不易誤觸，修好 Ctrl+F 尋找列、側欄跳動等小問題"
+      }
+    },
+    {
+      "version": "2.0.0",
+      "date": "2026-12-09T12:11:39Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "1.3.6",
+      "date": "2026-11-20T13:27:40Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "1.3.5",
+      "date": "2026-11-20T12:42:23Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "1.3.3",
+      "date": "2026-11-20T08:31:36Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "1.3.2",
+      "date": "2026-11-19T12:29:48Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "1.3.1",
+      "date": "2026-11-19T09:10:45Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "1.3.0",
+      "date": "2026-11-19T02:42:16Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "1.2.5",
+      "date": "2026-11-14T15:13:53Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "1.2.4",
+      "date": "2026-11-14T14:47:32Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "1.2.3",
+      "date": "2026-11-14T14:30:50Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "1.2.2",
+      "date": "2026-11-13T09:02:15Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "1.2.1",
+      "date": "2026-11-13T08:17:05Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-11-13T06:53:18Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "1.1.6",
+      "date": "2026-11-13T05:20:43Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "1.1.5",
+      "date": "2026-11-11T02:42:34Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "1.1.4",
+      "date": "2026-11-05T15:35:20Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "1.1.3",
+      "date": "2026-11-05T14:56:23Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "1.1.2",
+      "date": "2026-11-05T13:36:48Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-11-05T00:22:42Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "1.0.2",
+      "date": "2026-10-29T05:56:46Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "1.0.1",
+      "date": "2026-10-29T04:37:19Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "0.4.3",
+      "date": "2026-10-24T16:17:09Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "0.4.2",
+      "date": "2026-10-24T10:21:55Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "0.4.1",
+      "date": "2026-10-23T16:04:46Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "0.4.0",
+      "date": "2026-10-22T14:04:24Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "0.3.0",
+      "date": "2026-10-21T09:46:46Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "0.2.0",
+      "date": "2026-10-21T04:33:05Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "0.1.2",
+      "date": "2026-10-16T13:05:56Z",
+      "level": "normal",
+      "force": false
+    },
+    {
+      "version": "0.1.1",
+      "date": "2026-10-16T12:47:15Z",
+      "level": "normal",
+      "force": false
+    }
+  ],
+  "files": {
+    "setup": {
+      "name": "Mocha-2.1.0-setup.exe",
+      "size": 121023057,
+      "sha256": "8b8b3d34a430afff735a893b9d9fd94e9b44923e07e5ddf68b99303c7ae6e6b4",
+      "md5": "58310277d0dd0d336d19d65fd9e1db3b"
+    },
+    "zip": {
+      "name": "Mocha-2.1.0-win-x64.zip",
+      "size": 163248779,
+      "sha256": "1ea42e36b1b53ea6315a03865db368def7b814de3624bd679093a4bf9d4f451c",
+      "md5": "0f220b649d124ed6d21554e5babbc8ef"
+    }
+  },
+  "mirrors": [
+    "https://cnb.cool/makestudio/mocha-release/-/releases/download/v{version}/{name}",
+    "https://mocha.makestudio.cn/download/{name}",
+    "https://github.com/dangaow/mocha-releases/releases/download/v{version}/{name}",
+    "https://ghfast.top/https://github.com/dangaow/mocha-releases/releases/download/v{version}/{name}",
+    "https://gh-proxy.com/https://github.com/dangaow/mocha-releases/releases/download/v{version}/{name}",
+    "https://ghproxy.net/https://github.com/dangaow/mocha-releases/releases/download/v{version}/{name}"
+  ]
+}
