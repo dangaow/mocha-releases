@@ -1,7 +1,16 @@
 {
   "v": 1,
-  "latest": "1.3.6",
+  "latest": "2.0.0",
   "versions": [
+    {
+      "version": "2.0.0",
+      "date": "2026-12-09T12:12:16.566Z",
+      "level": "important",
+      "force": false,
+      "notes": {
+        "zh-TW": "Mocha 2.0：全新設計、25 款皮膚、液態玻璃、分頁同步與傳送分頁、隔空傳送、網站裝成 App、播放頁獨立視窗、更新通道（正式版 / 搶先版）、大陸連線自動挑最快的線路"
+      }
+    },
     {
       "version": "1.3.6",
       "date": "2026-11-20T13:32:08.511Z",
@@ -224,16 +233,16 @@
   ],
   "files": {
     "setup": {
-      "name": "Mocha-1.3.6-setup.exe",
-      "size": 124845899,
-      "sha256": "2527cfcba1d7ba039dbe4a411c4cebf69408675123cb4f77074d07a78c5c7b95",
-      "md5": "51ccf828f8309a87f393375d02bcc1ab"
+      "name": "Mocha-2.0.0-setup.exe",
+      "size": 120997227,
+      "sha256": "3724faefae839f502456ce9e3edb59b047a8013b5e218ccc821ff6fc059869ad",
+      "md5": "5d9f35448d715534e731677c240331c8"
     },
     "zip": {
-      "name": "Mocha-1.3.6-win-x64.zip",
-      "size": 165687118,
-      "sha256": "33432bade9ba8f9975b3d375287e67b6d2fa856d38bc1ffd189b6433f7ac38a4",
-      "md5": "ba07e6418941eecf99e139b547931a93"
+      "name": "Mocha-2.0.0-win-x64.zip",
+      "size": 163213081,
+      "sha256": "fd8ca0eed9a81888c73fb18f666f95c20f894b837bb6071a240f4d3927aabe49",
+      "md5": "7c975a62f0073239e73889e24e97d9fc"
     }
   },
   "mirrors": [
