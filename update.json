@@ -1,7 +1,16 @@
 {
   "v": 1,
-  "latest": "2.0.0",
+  "latest": "2.1.1",
   "versions": [
+    {
+      "version": "2.1.1",
+      "date": "2026-12-11T06:22:26.651Z",
+      "level": "important",
+      "force": false,
+      "notes": {
+        "zh-TW": "🎤 桌面歌詞換新：一塊小小的播放頁，可以拖，透明度、對齊自己調\n🫧 真的會撕的保護膜\n🌗 播放頁背景照封面亮度自動變暗\n📐 視窗變窄、開側邊面板也不擠\n✨ 整個軟體的圓角和動畫一致\n💬 對話框換新，網頁跳的提醒也用 Mocha 自己的卡片\n🔑 密碼可以自己新增\n⭐ 一鍵設成預設瀏覽器\n🔧 修好 Ctrl+F 尋找列、選單邊角、網頁變小一圈等小問題"
+      }
+    },
     {
       "version": "2.0.0",
       "date": "2026-12-09T12:12:16.566Z",
@@ -233,16 +242,16 @@
   ],
   "files": {
     "setup": {
-      "name": "Mocha-2.0.0-setup.exe",
-      "size": 120997227,
-      "sha256": "3724faefae839f502456ce9e3edb59b047a8013b5e218ccc821ff6fc059869ad",
-      "md5": "5d9f35448d715534e731677c240331c8"
+      "name": "Mocha-2.1.1-setup.exe",
+      "size": 120969643,
+      "sha256": "3f7c3d1b1bb0bbc4e5dc7ce6cd8a86aad2f3467ce05d2a7d9ff811077298112e",
+      "md5": "3e2b12383fc0c2d3b70c4f45607576f6"
     },
     "zip": {
-      "name": "Mocha-2.0.0-win-x64.zip",
-      "size": 163213081,
-      "sha256": "fd8ca0eed9a81888c73fb18f666f95c20f894b837bb6071a240f4d3927aabe49",
-      "md5": "7c975a62f0073239e73889e24e97d9fc"
+      "name": "Mocha-2.1.1-win-x64.zip",
+      "size": 163186483,
+      "sha256": "e1dce20cf9a187df83b965f44feca3b95e926a77a272717bfb71fa5ab570c9e2",
+      "md5": "52f42a927131ec2ce7aada2092ea220b"
     }
   },
   "mirrors": [
