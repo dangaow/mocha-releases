@@ -1,7 +1,16 @@
 {
   "v": 1,
-  "latest": "2.1.5",
+  "latest": "2.1.6",
   "versions": [
+    {
+      "version": "2.1.6",
+      "date": "2026-12-12T06:17:06.074Z",
+      "level": "normal",
+      "force": false,
+      "notes": {
+        "zh-TW": "⏪ 拖進度、往回跳時歌詞像起霧一樣飄開再落定，不再急急忙忙捲上去\n🎶 背景和聲照自己的時間逐字亮起，唱完退回灰色，不再閃\n📱 播放頁可以變成螢幕右邊的窄長小窗，能釘在最上層、記住位置\n🔍 逐字歌詞優先（多了酷狗逐字），對歌時用上專輯，封面直接查專輯\n🖥️ 播放頁打磨：大螢幕封面變大、歌名歌手分出主次、窄的時候排得更整齊\n🔧 修好最大化時拖動播放頁帶出另一個視窗、英文歌出現奇怪羅馬音等小問題"
+      }
+    },
     {
       "version": "2.1.5",
       "date": "2026-12-11T17:48:43.652Z",
@@ -251,16 +260,16 @@
   ],
   "files": {
     "setup": {
-      "name": "Mocha-2.1.5-setup.exe",
-      "size": 120995472,
-      "sha256": "53436355e3ef64b3216bc7ce480e4f7734a9f44944b315766bf9920f1909adcc",
-      "md5": "511896c072bd4ace9608b4ea2ccfaffe"
+      "name": "Mocha-2.1.6-setup.exe",
+      "size": 121003510,
+      "sha256": "1efd6fa6ef8637150676dfedb63d7b52a87d3c93c476379554cca02eccd31fe4",
+      "md5": "30fea611c99ae35c9f37dd4834a893a4"
     },
     "zip": {
-      "name": "Mocha-2.1.5-win-x64.zip",
-      "size": 163222369,
-      "sha256": "7b59425d88b468cf6c052d632e75b9d147fd5c5255ec95914672b7fd9a446584",
-      "md5": "e3b5fac319aa22a0a419ec9574ca3305"
+      "name": "Mocha-2.1.6-win-x64.zip",
+      "size": 163234651,
+      "sha256": "e3aa8db0cdc6e89a9e9fe4d2d8d7f27f77c61a4d868e237ede78227e350e19c3",
+      "md5": "591b4db09c725a7670ff59bbd513caf5"
     }
   },
   "mirrors": [
