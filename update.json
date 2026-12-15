@@ -1,7 +1,16 @@
 {
   "v": 1,
-  "latest": "2.1.7",
+  "latest": "2.1.8",
   "versions": [
+    {
+      "version": "2.1.8",
+      "date": "2026-12-15T06:56:43.772Z",
+      "level": "important",
+      "force": false,
+      "notes": {
+        "zh-TW": "QQ 音樂逐字歌詞（含翻譯、羅馬音）、自訂搜尋引擎、直式分頁的標題列、網址列拉滿整排、更省記憶體、桌面歌詞進度條一直都在"
+      }
+    },
     {
       "version": "2.1.7",
       "date": "2026-12-14T23:53:06.256Z",
@@ -269,16 +278,16 @@
   ],
   "files": {
     "setup": {
-      "name": "Mocha-2.1.7-setup.exe",
-      "size": 121125135,
-      "sha256": "370a851389d4f16036804dcad3936e583951e6ff6b007560d399fb365f2904b0",
-      "md5": "c073c27ac8e13c65fcef369806039494"
+      "name": "Mocha-2.1.8-setup.exe",
+      "size": 121138956,
+      "sha256": "9b032f0a631dc048a09b26a42d0f26c8e62059c82f6fa18b56d62a0c424b2222",
+      "md5": "54a020e54c98fa5459c0b395753474ef"
     },
     "zip": {
-      "name": "Mocha-2.1.7-win-x64.zip",
-      "size": 163386403,
-      "sha256": "e61f934d70c1a1ef0bd71ed199b58e18dadffaf62d941636c040793b54ad2d12",
-      "md5": "7e6ebb12a7dc3a083b5d02a727152c74"
+      "name": "Mocha-2.1.8-win-x64.zip",
+      "size": 163405342,
+      "sha256": "5c80ffcccf52ec93d14602b7a44e81c17ae380f89d67c133ac7e3b1303816485",
+      "md5": "de57d0a0748e96ce401a59c0fe095231"
     }
   },
   "mirrors": [
