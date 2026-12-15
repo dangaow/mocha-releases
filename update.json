@@ -1,7 +1,16 @@
 {
   "v": 1,
-  "latest": "2.1.8",
+  "latest": "2.1.9",
   "versions": [
+    {
+      "version": "2.1.9",
+      "date": "2026-12-15T15:04:16.357Z",
+      "level": "important",
+      "force": false,
+      "notes": {
+        "zh-TW": "🎵 QQ 音樂也有逐字歌詞，還有翻譯和羅馬音\n🛡️ 擋掉網站統計碼：百度統計、Google Analytics、51LA、熱力圖不再載入\n🔄 卡住或閃退會自己重新打開，分頁照樣還原；紀錄存在下載資料夾，可以寄給開發者\n⏳ 更新時會跳出進度視窗，「關於」頁可以直接更新\n🔍 自訂搜尋引擎\n🪟 直式分頁多了標題列，整條都能拖動視窗\n🧰 開發者工具可以拖寬度\n🔧 偶爾打開全黑會自己重畫；更新被誤退回舊版的問題修好了"
+      }
+    },
     {
       "version": "2.1.8",
       "date": "2026-12-15T06:56:43.772Z",
@@ -278,16 +287,16 @@
   ],
   "files": {
     "setup": {
-      "name": "Mocha-2.1.8-setup.exe",
-      "size": 121138956,
-      "sha256": "9b032f0a631dc048a09b26a42d0f26c8e62059c82f6fa18b56d62a0c424b2222",
-      "md5": "54a020e54c98fa5459c0b395753474ef"
+      "name": "Mocha-2.1.9-setup.exe",
+      "size": 121162056,
+      "sha256": "edbac77ea7c3333c4f480d13ead3bd73110236a4ae2554cc175b485a12df272f",
+      "md5": "576da194db11b7f1b0aabb7dd1a87288"
     },
     "zip": {
-      "name": "Mocha-2.1.8-win-x64.zip",
-      "size": 163405342,
-      "sha256": "5c80ffcccf52ec93d14602b7a44e81c17ae380f89d67c133ac7e3b1303816485",
-      "md5": "de57d0a0748e96ce401a59c0fe095231"
+      "name": "Mocha-2.1.9-win-x64.zip",
+      "size": 163442554,
+      "sha256": "92fa1fcb54b9abc572a4667528d77adb2bdff48e208bcf900528bef8a87cbaed",
+      "md5": "e944afbde84f146fd7f6f1d44707412a"
     }
   },
   "mirrors": [
