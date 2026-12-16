@@ -1,7 +1,16 @@
 {
   "v": 1,
-  "latest": "2.1.9",
+  "latest": "2.2.0",
   "versions": [
+    {
+      "version": "2.2.0",
+      "date": "2026-12-16T02:37:03.754Z",
+      "level": "important",
+      "force": false,
+      "notes": {
+        "zh-TW": "皮膚工坊、小莫茶陪伴、多帳號分頁、稍後閱讀、網頁強制深色、聽歌紀錄和年度回顧、歌詞分享卡、密碼產生器、App 內意見回饋、Mocha 工作管理員；按鈕和頭像也整理過了，閃退也會自己重開"
+      }
+    },
     {
       "version": "2.1.9",
       "date": "2026-12-15T15:04:16.357Z",
@@ -287,16 +296,16 @@
   ],
   "files": {
     "setup": {
-      "name": "Mocha-2.1.9-setup.exe",
-      "size": 121162056,
-      "sha256": "edbac77ea7c3333c4f480d13ead3bd73110236a4ae2554cc175b485a12df272f",
-      "md5": "576da194db11b7f1b0aabb7dd1a87288"
+      "name": "Mocha-2.2.0-setup.exe",
+      "size": 121276955,
+      "sha256": "e5010c5611349a099b6f08ba3bd53e211319923415f7b91ebe2cd008082aacbe",
+      "md5": "75f8b34060d0743723302df0ee0651b1"
     },
     "zip": {
-      "name": "Mocha-2.1.9-win-x64.zip",
-      "size": 163442554,
-      "sha256": "92fa1fcb54b9abc572a4667528d77adb2bdff48e208bcf900528bef8a87cbaed",
-      "md5": "e944afbde84f146fd7f6f1d44707412a"
+      "name": "Mocha-2.2.0-win-x64.zip",
+      "size": 163605067,
+      "sha256": "a297750ca2d6b4996f8de618935aa63c9990c06e09dd8f70781576f37079ca83",
+      "md5": "80e856caf2e1b1bb3a4cc902416ae39b"
     }
   },
   "mirrors": [
