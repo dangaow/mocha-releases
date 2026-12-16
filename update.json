@@ -1,7 +1,16 @@
 {
   "v": 1,
-  "latest": "2.2.0",
+  "latest": "2.3.0",
   "versions": [
+    {
+      "version": "2.3.0",
+      "date": "2026-12-16T15:09:06.401Z",
+      "level": "normal",
+      "force": false,
+      "notes": {
+        "zh-TW": "手機版「兜」來了：手機分享選「兜」就到電腦，不用同一個網路、沒有字數限制；電腦也能傳回手機。自訂 App 圖示工作列也會跟著換。"
+      }
+    },
     {
       "version": "2.2.0",
       "date": "2026-12-16T02:37:03.754Z",
@@ -296,16 +305,16 @@
   ],
   "files": {
     "setup": {
-      "name": "Mocha-2.2.0-setup.exe",
-      "size": 121276955,
-      "sha256": "e5010c5611349a099b6f08ba3bd53e211319923415f7b91ebe2cd008082aacbe",
-      "md5": "75f8b34060d0743723302df0ee0651b1"
+      "name": "Mocha-2.3.0-setup.exe",
+      "size": 121322343,
+      "sha256": "a095f6d52942a866da1d2ce5a03dee96e6a17747e21e88f36280a6ad35b26959",
+      "md5": "870f4e308cdc09824a27381c165e1ced"
     },
     "zip": {
-      "name": "Mocha-2.2.0-win-x64.zip",
-      "size": 163605067,
-      "sha256": "a297750ca2d6b4996f8de618935aa63c9990c06e09dd8f70781576f37079ca83",
-      "md5": "80e856caf2e1b1bb3a4cc902416ae39b"
+      "name": "Mocha-2.3.0-win-x64.zip",
+      "size": 163665713,
+      "sha256": "70ca001d73d0e9b3209c68832466adbfe46098f353c1b83a1f0d978bd8e0ba57",
+      "md5": "e14cc6a0b60d7e9e1ebc3753eb1e835e"
     }
   },
   "mirrors": [
