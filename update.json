@@ -1,7 +1,16 @@
 {
   "v": 1,
-  "latest": "2.3.0",
+  "latest": "2.3.1",
   "versions": [
+    {
+      "version": "2.3.1",
+      "date": "2026-12-17T05:34:30.264Z",
+      "level": "normal",
+      "force": false,
+      "notes": {
+        "zh-TW": "意見回饋可以收到開發者的回覆和處理進度：回報後，開發者回覆或標示已修好時，Mocha 會通知你，也能在意見回饋視窗最上面看到。"
+      }
+    },
     {
       "version": "2.3.0",
       "date": "2026-12-16T15:09:06.401Z",
@@ -305,16 +314,16 @@
   ],
   "files": {
     "setup": {
-      "name": "Mocha-2.3.0-setup.exe",
-      "size": 121322343,
-      "sha256": "a095f6d52942a866da1d2ce5a03dee96e6a17747e21e88f36280a6ad35b26959",
-      "md5": "870f4e308cdc09824a27381c165e1ced"
+      "name": "Mocha-2.3.1-setup.exe",
+      "size": 121326187,
+      "sha256": "332157d565f36cfbea98c6afd5e7b0f55b14c1fe00551a06c7903c55d97c0c7e",
+      "md5": "bece101d04e8eed3cd418d3911db5ec2"
     },
     "zip": {
-      "name": "Mocha-2.3.0-win-x64.zip",
-      "size": 163665713,
-      "sha256": "70ca001d73d0e9b3209c68832466adbfe46098f353c1b83a1f0d978bd8e0ba57",
-      "md5": "e14cc6a0b60d7e9e1ebc3753eb1e835e"
+      "name": "Mocha-2.3.1-win-x64.zip",
+      "size": 163670240,
+      "sha256": "1f33ac91b45486366cd4f1cca8c38d459979ddd7d0a93615e1ff3a4b9c61704a",
+      "md5": "076633b35486e8597dc2654267e7b23f"
     }
   },
   "mirrors": [
