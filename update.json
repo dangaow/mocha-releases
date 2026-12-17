@@ -1,7 +1,16 @@
 {
   "v": 1,
-  "latest": "2.3.1",
+  "latest": "2.3.2",
   "versions": [
+    {
+      "version": "2.3.2",
+      "date": "2026-12-17T06:03:34.408Z",
+      "level": "normal",
+      "force": false,
+      "notes": {
+        "zh-TW": "檢查更新更穩：新增官網鏡像來源，國內網路也能查到新版"
+      }
+    },
     {
       "version": "2.3.1",
       "date": "2026-12-17T05:34:30.264Z",
@@ -314,16 +323,16 @@
   ],
   "files": {
     "setup": {
-      "name": "Mocha-2.3.1-setup.exe",
-      "size": 121326187,
-      "sha256": "332157d565f36cfbea98c6afd5e7b0f55b14c1fe00551a06c7903c55d97c0c7e",
-      "md5": "bece101d04e8eed3cd418d3911db5ec2"
+      "name": "Mocha-2.3.2-setup.exe",
+      "size": 121328623,
+      "sha256": "ec9e532a676eb08147633cf66423c3ddb46928e3bf0aca99c5f0f727a5b2d6e9",
+      "md5": "4cd7761792cf6cb32d249898f45cb961"
     },
     "zip": {
-      "name": "Mocha-2.3.1-win-x64.zip",
-      "size": 163670240,
-      "sha256": "1f33ac91b45486366cd4f1cca8c38d459979ddd7d0a93615e1ff3a4b9c61704a",
-      "md5": "076633b35486e8597dc2654267e7b23f"
+      "name": "Mocha-2.3.2-win-x64.zip",
+      "size": 163674149,
+      "sha256": "9582b5d6e115322b5ded91098746b29d9f0dc3cf3fb532fbc530118f6b09ec2f",
+      "md5": "76fe816f3d0a106a502cb5830dd9449f"
     }
   },
   "mirrors": [
