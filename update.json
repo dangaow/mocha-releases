@@ -1,7 +1,16 @@
 {
   "v": 1,
-  "latest": "2.3.2",
+  "latest": "2.4.0",
   "versions": [
+    {
+      "version": "2.4.0",
+      "date": "2026-12-22T03:36:21.809Z",
+      "level": "important",
+      "force": false,
+      "notes": {
+        "zh-TW": "更省電腦：記憶體和放著不用時的 CPU 都降了一截，動態背景也輕了好幾倍\n換 App 圖示，桌面捷徑和工作列會馬上跟著換（以前要重開才會變）\n播放頁左上角的按鈕，幾秒沒用會自己淡出，滑鼠移上去就回來\n手機「兜」：修好 Wi-Fi 直連小程式一打開就當掉；電腦也會自己去找手機，不再被防火牆擋住（要搭配兜 1.2.0）\n回報問題修好了，日誌會一起送到開發者手上，也收得到回覆\n小莫茶不再長腳了"
+      }
+    },
     {
       "version": "2.3.2",
       "date": "2026-12-17T06:03:34.408Z",
@@ -323,16 +332,16 @@
   ],
   "files": {
     "setup": {
-      "name": "Mocha-2.3.2-setup.exe",
-      "size": 121328623,
-      "sha256": "ec9e532a676eb08147633cf66423c3ddb46928e3bf0aca99c5f0f727a5b2d6e9",
-      "md5": "4cd7761792cf6cb32d249898f45cb961"
+      "name": "Mocha-2.4.0-setup.exe",
+      "size": 120914176,
+      "sha256": "32d5290343fb7492cb640afc2a97a435e70fd5b998f1396683e06b2bcb6d02e8",
+      "md5": "296dcdf7c6b4d6d979367d4d652b6f44"
     },
     "zip": {
-      "name": "Mocha-2.3.2-win-x64.zip",
-      "size": 163674149,
-      "sha256": "9582b5d6e115322b5ded91098746b29d9f0dc3cf3fb532fbc530118f6b09ec2f",
-      "md5": "76fe816f3d0a106a502cb5830dd9449f"
+      "name": "Mocha-2.4.0-win-x64.zip",
+      "size": 163125078,
+      "sha256": "7a4fce8c21d9c5d59dda71eb6dfd04870ccdb1db65400e2bdd76a301a1bbd868",
+      "md5": "f011fe393b2081584e43a8c461f2370c"
     }
   },
   "mirrors": [
