@@ -5,119 +5,92 @@
 <h1 align="center">Mocha 莫茶蛋糕</h1>
 
 <p align="center">
-  一個可愛、安靜、安全的瀏覽器，還有一杯會寫程式的小莫茶陪你 ☕ (*´▽`*)<br/>
+  可愛、安靜、安全的瀏覽器 ☕<br/>
   <sub>繁體中文 ・ 简体中文 ・ English ・ 日本語 ・ 萌語 ♡</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/dangaow/mocha-releases/releases/latest"><b>⬇ 下載最新版（Windows）</b></a>
+  <a href="https://mocha.makestudio.cn"><b>官網</b></a> ・ <a href="https://github.com/dangaow/mocha-releases/releases/latest"><b>下載最新版（Windows 10 / 11）</b></a> ・ <a href="https://mocha.makestudio.cn/roadmap.html"><b>開發進度</b></a>
 </p>
 
 ---
 
-## 下載安裝
+## 安裝
 
-1. 到 [**Releases**](https://github.com/dangaow/mocha-releases/releases/latest) 下載 `Mocha-x.y.z-setup.exe`
-2. 雙擊安裝，可以自己選安裝位置
-3. 第一次打開會有一段可愛的引導：選語言、深色 / 淺色、背景，還能從 Chrome / Edge / Firefox 匯入書籤、密碼和瀏覽紀錄
+1. 到[官網](https://mocha.makestudio.cn)或 [Releases](https://github.com/dangaow/mocha-releases/releases/latest) 下載 `Mocha-x.y.z-setup.exe`，打開它
+2. 第一次打開會問你幾件事：語言、外觀、分頁放哪邊、打開時要不要接著上次，也能把 Chrome、Edge、Firefox 的書籤搬過來
 
-> **跳出「Windows 已保護您的電腦」？**
-> Mocha 目前還沒有數位簽章，點「**其他資訊**」→「**仍要執行**」就可以了 (｀・ω・´)ゞ
+> **跳出「Windows 已保護您的電腦」？** Mocha 還沒有數位簽章。按「**其他資訊**」，再按「**仍要執行**」。
 
-**更新**：有新版本時 Mocha 會提醒你，點「立即更新」就好。國內會自動挑比較快的鏡像下載，下載完先核對檔案，
-裝好自動重新打開、分頁照樣還原；萬一新版本開不起來，會自動退回原本的版本。
+有新版本時 Mocha 會提醒你，按「立即更新」就好。下載完會先核對檔案，裝好分頁都還在；新版本開不起來的話，會自動換回原本的版本。
 
-系統需求：Windows 10 / 11（64 位元）
+## 有什麼
 
-## 1.0.1 有什麼
+- **主頁自己擺**：大時鐘、搜尋、常用網站，下面放待辦、筆記、專注、遊戲、音樂這些卡片，要幾張自己選
+- **25 款皮膚**：每款有自己的動態背景，深色模式有另外一套樣子
+- **分頁**：放側邊或上面都行。分組、分割畫面、多視窗、空間、休眠；同一個網站可以登入兩個帳號
+- **音樂**：網頁和電腦上的音樂軟體在放什麼都知道，逐字歌詞、桌面歌詞、工作列歌詞
+- **看網頁**：閱讀模式、整頁翻譯、選字翻譯、截圖標註、稍後閱讀、下載影片
+- **安全**：假網站和假安裝檔先擋下來；第三方 Cookie、統計碼、網址裡的追蹤參數預設都擋；密碼和瀏覽紀錄加密存在你的電腦
+- **擴充功能**：Chrome 和 Edge 商店的直接裝
+- **手機版「兜」**：安卓手機走到電腦旁邊就連上，照片、檔案、文字互傳，不經過伺服器。在[官網](https://mocha.makestudio.cn/dou.html)下載
+- **萌語 ♡**：語言選單裡有一個軟軟的版本
 
-### ☕ 工作臺：主頁是你的小桌面
-Mocha 的主頁不是網頁，而是一張張可以拖動、放大、藏起來的小卡片：
-待辦、筆記、番茄鐘（專注時擋掉分心網站）、剪貼簿、常用網站和軟體、遊戲庫（Steam、Epic、原神…）、音樂、下載、電腦狀態。
-內建背景會慢慢動（有顯示卡時），粉藍泡泡、檸檬葡萄、莓果汽水…大家都能用。
+## 會員
 
-### 🪪 個人介紹卡
-挑皮膚、放頭像、選標籤、貼便利貼和照片，存成**無損 PNG**，發推特也不會被壓糊。照片只存在你的電腦上。
-
-### 🛡️ 安全與隱私
-- **防詐騙**：高仿網址（`paypa1.com`、`alipay-verify.top`…）跳出警告；偽裝成安裝檔的可疑下載先暫停
-- **被撤銷的憑證擋下來**：和 Chrome 用同一份清單，私鑰外洩的憑證打不開
-- **擋追蹤**：第三方 Cookie 預設封鎖、網址裡的追蹤參數自動清掉、內建廣告攔截
-- **都加密存著**：密碼、Cookie、瀏覽紀錄、筆記用系統金鑰加密；密碼保存器還能再加一道主密碼
-- **不收集個人資料、沒有統計**
-
-### 💻 給寫程式的人
-- 打開 JSON 自動排整齊、上色、可以收合（跟著深色 / 淺色）、程式碼字型可以自己選
-- 會員還有進階小工具：指令列（`Ctrl+K`）直接算 JWT、時間戳、顏色、正則，GitHub 卡片看 PR 和 CI
-
-### 📖 閱讀與翻譯
-閱讀模式（字級、配色、朗讀）、整頁翻譯（雙語對照）、選字就能翻譯、Shift+點連結先預覽。
-
-### 🧩 Chrome 擴充功能
-從 Chrome / Edge 商店直接安裝：uBlock Origin Lite、Dark Reader、沉浸式翻譯、Bitwarden、Tampermonkey…
-
-### ♡ 萌語
-語言選單裡的「萌語」把每一句話都換成軟軟的說法，還藏了一堆彩蛋：戳戳小莫茶、在搜尋框打 `/運勢`…
-
-### ⚡ 還有
-直式 / 橫式分頁、固定分頁和分頁群組、分割畫面、分頁休眠、多視窗、Alt+Space 小搜尋框、自訂快捷鍵、
-截圖、正在播放和歌詞、加密備份、36 個成就，斷網的時候還能玩接豆豆。
-
-## 👑 Mocha 會員
-
-**瀏覽器功能永遠免費。** 會員多一點可愛，也是支持 Mocha 繼續做下去：
+瀏覽器的功能都免費。會員多了外觀（4 款雙色皮膚、背景、小莫茶的衣服、時鐘樣式、App 圖示…）、幾個進階小工具，還有書籤和密碼的端對端加密同步。
 
 | 一個月 | 一年 | 永久 |
 | :---: | :---: | :---: |
-| **¥5** | **¥15** | **¥40**（一次買斷 ♡） |
+| ¥5 | ¥15 | ¥40 |
 
-> ♾ **會員保證**：功能永久免費更新，絕對不會再出新的會員或要花錢的地方！
+會員包含之後所有的功能更新，不會再出新的會員，也不會有別的地方要花錢。在 Mocha 的「設定 → 帳號與會員 → Mocha 會員」用支付寶或微信付款。
 
-會員包含：
-- 小莫茶的新衣服和杯子口味、會員背景和背景特效、漸層主題色、App 圖示配色、時鐘樣式、節日裝扮、會員徽章
-- **Mocha 帳號＋端對端加密同步**：書籤、紀錄、密碼、設定、待辦在每台電腦都一樣；先在你的電腦加密才上傳，連我們都看不到。每一項都可以單獨關，看得到登入過的電腦、可以遠端登出
-- 開發者工具箱、GitHub 卡片
+## 遇到問題
 
-在 Mocha 的「設定 → Mocha 會員」用支付寶或微信付款（記得備註電子郵件），激活碼會寄到你的信箱。
-
-## 常見問題
-
-**打開後沒有出現視窗？**
-先到工作管理員結束所有 Mocha，再打開一次。還是不行的話，到「設定 → 關於 → 匯出診斷資訊」把檔案傳給我們（裡面的網址只留網域、不含個人資料）。
-
-**防毒軟體說有問題？**
-因為還沒有數位簽章，部分防毒軟體可能會誤判。請只從這個頁面的 Releases 下載。
-
-**怎麼移除？**
-Windows 設定 → 應用程式 → 找到 Mocha → 解除安裝。
+- **用起來怪怪的、想要什麼功能**：Mocha 裡按「設定 → 關於 Mocha → 寫意見」，或寄信到 3650490233@qq.com
+- **打開後沒有視窗**：在工作管理員結束所有 Mocha，再打開一次
+- **畫面全黑或閃爍**：「設定 → 系統與效能」把「圖形加速」關掉，再重新打開
+- **防毒軟體說有問題**：還沒有數位簽章，有些防毒會誤判。請只從官網或這個頁面下載
+- **移除**：Windows 設定 → 應用程式 → Mocha → 解除安裝
 
 ---
 
 <details>
+<summary><b>简体中文</b></summary>
+
+**Mocha** 是一个可爱、安静、安全的 Windows 浏览器。
+
+- 从[官网](https://mocha.makestudio.cn)或 [Releases](https://github.com/dangaow/mocha-releases/releases/latest) 下载 `Mocha-x.y.z-setup.exe`。弹出「Windows 已保护你的电脑」时，点「**更多信息**」→「**仍要运行**」（还没有数字签名）
+- 主页自己摆、25 款皮肤、逐字歌词、整页翻译、Chrome 扩展、挡假网站和跟踪
+- 安卓手机装「兜」，走到电脑旁边就能互传照片和文件：[下载](https://mocha.makestudio.cn/dou.html)
+- 浏览器功能都免费。会员（一个月 ¥5、一年 ¥15、永久 ¥40）多了外观和加密同步
+
+</details>
+
+<details>
 <summary><b>English</b></summary>
 
-**Mocha** is a cute, quiet and safe browser for Windows — with Little Mocha, a coding coffee cup, keeping you company ☕
+**Mocha** is a cute, quiet and safe browser for Windows 10 / 11.
 
-- Download `Mocha-x.y.z-setup.exe` from [Releases](https://github.com/dangaow/mocha-releases/releases/latest) and run it.
-- If Windows shows "Windows protected your PC", click **More info → Run anyway** (Mocha isn't code-signed yet).
-- Updates: Mocha tells you when a new version is out. Downloads are verified before installing, and if a new version fails to start, Mocha rolls back automatically.
-- Highlights: a native Workbench home (to-dos, notes, focus timer, game library, music), intro cards saved as lossless PNGs,
-  lookalike-domain and fake-installer protection, revoked-certificate blocking, tracker blocking, encrypted local data,
-  a JSON viewer and developer tools, reader mode and full-page translation, Chrome extensions, and a few hidden easter eggs.
-- **Mocha Membership** (¥5 / month, ¥15 / year, ¥40 forever — every member gets all future feature updates free, and there will never be a new tier or anything else to pay for): extra looks for Little Mocha and Mocha, plus a Mocha Account with end-to-end encrypted sync. All browser features stay free.
+- Get `Mocha-x.y.z-setup.exe` from the [website](https://mocha.makestudio.cn) or [Releases](https://github.com/dangaow/mocha-releases/releases/latest). If Windows shows “Windows protected your PC”, choose **More info → Run anyway** (Mocha isn’t code-signed yet).
+- A home page you arrange yourself, 25 skins with live backgrounds, word-by-word lyrics, full-page translation, Chrome extensions, and protection from fake sites and trackers.
+- **Dou**, the Android app, connects when your phone is near your computer and sends photos, files and text without a server: [download](https://mocha.makestudio.cn/dou.html).
+- Updates are checked before installing. If a new version won’t start, Mocha goes back to the old one.
+- Everything in the browser is free. Membership (¥5 a month, ¥15 a year, ¥40 for life) adds looks, a few extra tools and end-to-end encrypted sync.
 
 </details>
 
 <details>
 <summary><b>日本語</b></summary>
 
-**Mocha** は、かわいくて静かで安全な Windows 用ブラウザです。プログラミングするモカちゃんがいっしょです ☕
+**Mocha** は、かわいくて静かで安全な Windows 10 / 11 用ブラウザです。
 
-- [Releases](https://github.com/dangaow/mocha-releases/releases/latest) から `Mocha-x.y.z-setup.exe` をダウンロードして実行してください。
-- 「Windows によって PC が保護されました」と表示されたら、**詳細情報 → 実行** をクリックしてください（まだコード署名がありません）。
-- アップデートはダウンロード後にファイルを確認してからインストールし、新しいバージョンが起動しなければ自動で元に戻します。
-- **Mocha メンバーシップ**（月 ¥5・年 ¥15・永久 ¥40。メンバーはこの先の機能アップデートもずっと無料、新しい課金は増やしません）：見た目の追加と、エンドツーエンド暗号化の同期。ブラウザの機能はずっと無料です。
+- [公式サイト](https://mocha.makestudio.cn)か [Releases](https://github.com/dangaow/mocha-releases/releases/latest) から `Mocha-x.y.z-setup.exe` をダウンロードしてください。「Windows によって PC が保護されました」と出たら、**詳細情報 → 実行** を押してください（まだコード署名がありません）。
+- 自分で並べるホーム、動く背景の 25 種類のスキン、単語ごとの歌詞、ページ翻訳、Chrome の拡張機能、偽サイトとトラッカーのブロック。
+- Android アプリ「兜」を入れると、スマホがパソコンの近くにあるときに写真やファイルを送り合えます。サーバーは通りません：[ダウンロード](https://mocha.makestudio.cn/dou.html)
+- ブラウザの機能はすべて無料です。メンバーシップ（1 か月 ¥5、1 年 ¥15、永久 ¥40）は見た目と暗号化同期が増えます。
 
 </details>
 
-<p align="center"><sub>這個 repo 只放安裝檔，Mocha 的原始碼不公開。</sub></p>
+<p align="center"><sub>這裡只放安裝檔，Mocha 的原始碼不公開。</sub></p>
