@@ -1,7 +1,16 @@
 {
   "v": 1,
-  "latest": "2.4.0",
+  "latest": "2.5.1",
   "versions": [
+    {
+      "version": "2.5.1",
+      "date": "2026-12-23T13:48:43.194Z",
+      "level": "important",
+      "force": false,
+      "notes": {
+        "zh-TW": "主頁換了新樣子：大大的時鐘、常去的網站排一排，下面的卡片自己挑\n每款皮膚都活起來，背景會動，也可以關掉\n播放頁重新做過，封面會動的歌就讓它動，視窗拉窄會變成手機的排法\n歌詞可以自己找、自己放，五個來源一起找\n整個變順，記憶體也少了快三成\n設定可以搜尋了\n修好：顯示「已複製」卻貼不出去、同步中斷時書籤被誤刪"
+      }
+    },
     {
       "version": "2.4.0",
       "date": "2026-12-22T03:36:21.809Z",
@@ -332,16 +341,16 @@
   ],
   "files": {
     "setup": {
-      "name": "Mocha-2.4.0-setup.exe",
-      "size": 120914176,
-      "sha256": "32d5290343fb7492cb640afc2a97a435e70fd5b998f1396683e06b2bcb6d02e8",
-      "md5": "296dcdf7c6b4d6d979367d4d652b6f44"
+      "name": "Mocha-2.5.1-setup.exe",
+      "size": 132036543,
+      "sha256": "73bb03e1e2e086b98858d2066fb7508140c54c750459c8d6e40abc969a2e2a8c",
+      "md5": "f2f0348d324ac4843893415485b6db30"
     },
     "zip": {
-      "name": "Mocha-2.4.0-win-x64.zip",
-      "size": 163125078,
-      "sha256": "7a4fce8c21d9c5d59dda71eb6dfd04870ccdb1db65400e2bdd76a301a1bbd868",
-      "md5": "f011fe393b2081584e43a8c461f2370c"
+      "name": "Mocha-2.5.1-win-x64.zip",
+      "size": 165479838,
+      "sha256": "541398f37e047c8a432c40eb2c9630868c2d22d0eed110fcb1f078c9b2d5043a",
+      "md5": "51e786796baec1921f3a9a4b85551c03"
     }
   },
   "mirrors": [
