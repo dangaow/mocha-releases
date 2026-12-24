@@ -1,7 +1,16 @@
 {
   "v": 1,
-  "latest": "2.5.4",
+  "latest": "2.5.5",
   "versions": [
+    {
+      "version": "2.5.5",
+      "date": "2026-12-24T13:17:33.343Z",
+      "level": "important",
+      "force": false,
+      "notes": {
+        "zh-TW": "播放頁按暫停：封面會跟著縮小，歌詞停在原地，不會整串重新出現\n縮放更順"
+      }
+    },
     {
       "version": "2.5.4",
       "date": "2026-12-24T09:20:54.835Z",
@@ -368,16 +377,16 @@
   ],
   "files": {
     "setup": {
-      "name": "Mocha-2.5.4-setup.exe",
-      "size": 132062225,
-      "sha256": "c6795bb349d276f7a77b94d9f743b8ae62c288c80af5cc72ac036ccc2bef3c3e",
-      "md5": "f543cf298ce3aaf64371c03692e3e9f3"
+      "name": "Mocha-2.5.5-setup.exe",
+      "size": 132062232,
+      "sha256": "f2f7fd215edb5344a887dc62650eab84b2015efc497f3592cb383fe80b90a689",
+      "md5": "9511bd867831a3df5c8fc197fc426193"
     },
     "zip": {
-      "name": "Mocha-2.5.4-win-x64.zip",
-      "size": 165514089,
-      "sha256": "4d3817e7e08dcd7503fa4363efc408ce0288e68f66b4f7f5c914b42a8efdce40",
-      "md5": "f3917e69537d17acd1d6200800869cf1"
+      "name": "Mocha-2.5.5-win-x64.zip",
+      "size": 165514130,
+      "sha256": "a76e31b4b22a37171648bab81dba4fdbbb75351af3962298a28b4092326d30d8",
+      "md5": "46b10b41075c02ea899b44f219d97b86"
     }
   },
   "mirrors": [
