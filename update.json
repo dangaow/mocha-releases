@@ -1,7 +1,16 @@
 {
   "v": 1,
-  "latest": "2.5.2",
+  "latest": "2.5.3",
   "versions": [
+    {
+      "version": "2.5.3",
+      "date": "2026-12-24T00:51:30.901Z",
+      "level": "important",
+      "force": false,
+      "notes": {
+        "zh-TW": "少用很多記憶體：分頁開得多、螢幕解析度高的電腦最明顯\n切走的分頁、收起來的選單，不會再一直佔著"
+      }
+    },
     {
       "version": "2.5.2",
       "date": "2026-12-23T23:02:56.016Z",
@@ -350,16 +359,16 @@
   ],
   "files": {
     "setup": {
-      "name": "Mocha-2.5.2-setup.exe",
-      "size": 132056713,
-      "sha256": "d57d9e3974d8f74060a276faf82bafb91065c438e83ff517784b2415104de2aa",
-      "md5": "beac16412a3647caef70de278e87effd"
+      "name": "Mocha-2.5.3-setup.exe",
+      "size": 132061271,
+      "sha256": "42c728c65afd173a29237f586b9dc842d5d7a54e18de830db26a1fc3bca9c519",
+      "md5": "1920efa6066d5c8ef612bf889767e847"
     },
     "zip": {
-      "name": "Mocha-2.5.2-win-x64.zip",
-      "size": 165509578,
-      "sha256": "cc7a7cbce9bbc3fc35ff5d7afb23ae9d43334ea64636ddc6b9c32bba46803982",
-      "md5": "084d1bbb713a769e52043329190e1d73"
+      "name": "Mocha-2.5.3-win-x64.zip",
+      "size": 165512890,
+      "sha256": "fff852b0d982d1e4f02ab0f1dbb03015eb3084c64a20cfebdfe79e32f2d3afb8",
+      "md5": "71bffc07e432c9dc8472fc00b7bd2172"
     }
   },
   "mirrors": [
