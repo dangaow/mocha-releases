@@ -1,7 +1,16 @@
 {
   "v": 1,
-  "latest": "2.5.3",
+  "latest": "2.5.4",
   "versions": [
+    {
+      "version": "2.5.4",
+      "date": "2026-12-24T09:20:54.835Z",
+      "level": "important",
+      "force": false,
+      "notes": {
+        "zh-TW": "筆電更省電：用電池或內建顯示卡時，手停幾秒，主頁背景會慢慢停下來，一動又接著飄\n打開選單、指令列不會頓一下"
+      }
+    },
     {
       "version": "2.5.3",
       "date": "2026-12-24T00:51:30.901Z",
@@ -359,16 +368,16 @@
   ],
   "files": {
     "setup": {
-      "name": "Mocha-2.5.3-setup.exe",
-      "size": 132061271,
-      "sha256": "42c728c65afd173a29237f586b9dc842d5d7a54e18de830db26a1fc3bca9c519",
-      "md5": "1920efa6066d5c8ef612bf889767e847"
+      "name": "Mocha-2.5.4-setup.exe",
+      "size": 132062225,
+      "sha256": "c6795bb349d276f7a77b94d9f743b8ae62c288c80af5cc72ac036ccc2bef3c3e",
+      "md5": "f543cf298ce3aaf64371c03692e3e9f3"
     },
     "zip": {
-      "name": "Mocha-2.5.3-win-x64.zip",
-      "size": 165512890,
-      "sha256": "fff852b0d982d1e4f02ab0f1dbb03015eb3084c64a20cfebdfe79e32f2d3afb8",
-      "md5": "71bffc07e432c9dc8472fc00b7bd2172"
+      "name": "Mocha-2.5.4-win-x64.zip",
+      "size": 165514089,
+      "sha256": "4d3817e7e08dcd7503fa4363efc408ce0288e68f66b4f7f5c914b42a8efdce40",
+      "md5": "f3917e69537d17acd1d6200800869cf1"
     }
   },
   "mirrors": [
