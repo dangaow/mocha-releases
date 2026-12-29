@@ -1,7 +1,16 @@
 {
   "v": 1,
-  "latest": "2.5.5",
+  "latest": "2.5.6",
   "versions": [
+    {
+      "version": "2.5.6",
+      "date": "2026-12-29T16:19:54.851Z",
+      "level": "important",
+      "force": false,
+      "notes": {
+        "zh-TW": "小莫茶寫了一本手帳：跨年那幾天打開 Mocha 就看得到，翻開有音樂，只在你的電腦上\n12/31 最後 10 秒，主頁陪你一起倒數\n網頁上煩人的那塊，按右鍵藏起來\n分頁先收起來，明天早上自己回來\n按住右鍵劃一下：上一頁、下一頁、關分頁\n修好下載的右鍵、會員開始的日期"
+      }
+    },
     {
       "version": "2.5.5",
       "date": "2026-12-24T13:17:33.343Z",
@@ -377,16 +386,28 @@
   ],
   "files": {
     "setup": {
-      "name": "Mocha-2.5.5-setup.exe",
-      "size": 132062232,
-      "sha256": "f2f7fd215edb5344a887dc62650eab84b2015efc497f3592cb383fe80b90a689",
-      "md5": "9511bd867831a3df5c8fc197fc426193"
+      "name": "Mocha-2.5.6-setup.exe",
+      "size": 133759162,
+      "sha256": "68e9537106eeb1a5ed9f4c244aa01132ae55c067bccf17473e5c4ecd812edd79",
+      "md5": "6223a68151a8238ce53921360b31fe50"
     },
     "zip": {
-      "name": "Mocha-2.5.5-win-x64.zip",
-      "size": 165514130,
-      "sha256": "a76e31b4b22a37171648bab81dba4fdbbb75351af3962298a28b4092326d30d8",
-      "md5": "46b10b41075c02ea899b44f219d97b86"
+      "name": "Mocha-2.5.6-win-x64.zip",
+      "size": 167234572,
+      "sha256": "647a78d3c2bdc87ab33565027b98e4afe43ebb088fcbb8d3b2fdc7e1e770bee8",
+      "md5": "5a926e8c5b6328470abb7aa1314c3ca4"
+    },
+    "appimage": {
+      "name": "Mocha-2.5.6-linux-x86_64.AppImage",
+      "size": 149799068,
+      "sha256": "f5d43e6ff6fe3ff5cd9da722e6185a33a4ad10e245048b760279e6f3f751996c",
+      "md5": "1fc23339e872c2c1671967c717705dfe"
+    },
+    "deb": {
+      "name": "Mocha-2.5.6-linux-amd64.deb",
+      "size": 116385196,
+      "sha256": "ac1a6f669d5b39e3ed6dcdc353a6925bd04e77c49ff86ba4f5703314e95f9b77",
+      "md5": "be899b2acd3044be5bda439e3b30b2bf"
     }
   },
   "mirrors": [
