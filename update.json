@@ -1,7 +1,16 @@
 {
   "v": 1,
-  "latest": "2.5.6",
+  "latest": "2.5.7",
   "versions": [
+    {
+      "version": "2.5.7",
+      "date": "2026-12-30T01:29:30.428Z",
+      "level": "important",
+      "force": false,
+      "notes": {
+        "zh-TW": "擋廣告修好了：2.5.1 到 2.5.6 打開之後沒有作用，更新就會擋了\n裝好少占將近 50 MB"
+      }
+    },
     {
       "version": "2.5.6",
       "date": "2026-12-29T16:19:54.851Z",
@@ -386,28 +395,28 @@
   ],
   "files": {
     "setup": {
-      "name": "Mocha-2.5.6-setup.exe",
-      "size": 133759162,
-      "sha256": "68e9537106eeb1a5ed9f4c244aa01132ae55c067bccf17473e5c4ecd812edd79",
-      "md5": "6223a68151a8238ce53921360b31fe50"
+      "name": "Mocha-2.5.7-setup.exe",
+      "size": 120889704,
+      "sha256": "28960d07fb3906fa630ab517afcd9f916d62f0434f32562eefe865c8abb9833a",
+      "md5": "30f4307e872f2e3def6c5ebbb9661fbf"
     },
     "zip": {
-      "name": "Mocha-2.5.6-win-x64.zip",
-      "size": 167234572,
-      "sha256": "647a78d3c2bdc87ab33565027b98e4afe43ebb088fcbb8d3b2fdc7e1e770bee8",
-      "md5": "5a926e8c5b6328470abb7aa1314c3ca4"
+      "name": "Mocha-2.5.7-win-x64.zip",
+      "size": 151355346,
+      "sha256": "9926a49f5c6a89cbd5b7589cb897da7452c6de36fab437fc7d287fb204425502",
+      "md5": "e8f47410deaeeff9435d075c60855692"
     },
     "appimage": {
-      "name": "Mocha-2.5.6-linux-x86_64.AppImage",
-      "size": 149799068,
-      "sha256": "f5d43e6ff6fe3ff5cd9da722e6185a33a4ad10e245048b760279e6f3f751996c",
-      "md5": "1fc23339e872c2c1671967c717705dfe"
+      "name": "Mocha-2.5.7-linux-x86_64.AppImage",
+      "size": 133231526,
+      "sha256": "2d4db95a4991846ea6415d87ed0a3e127c2d793f6f638663dbca968eee5ee42c",
+      "md5": "fbf66cde4d603d8ad4dca7c22cda2821"
     },
     "deb": {
-      "name": "Mocha-2.5.6-linux-amd64.deb",
-      "size": 116385196,
-      "sha256": "ac1a6f669d5b39e3ed6dcdc353a6925bd04e77c49ff86ba4f5703314e95f9b77",
-      "md5": "be899b2acd3044be5bda439e3b30b2bf"
+      "name": "Mocha-2.5.7-linux-amd64.deb",
+      "size": 107038396,
+      "sha256": "8d3e3bf5c68139c84e47f88aebcc61c9018b6de521ad5e74302d661cc052af24",
+      "md5": "eadeb1b2fb8e94879d7395a5aeff7eff"
     }
   },
   "mirrors": [
