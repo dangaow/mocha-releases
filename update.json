@@ -1,7 +1,16 @@
 {
   "v": 1,
-  "latest": "2.5.7",
+  "latest": "2.5.8",
   "versions": [
+    {
+      "version": "2.5.8",
+      "date": "2026-12-30T08:24:00.452Z",
+      "level": "normal",
+      "force": false,
+      "notes": {
+        "zh-TW": "每天留一句：主頁日期下面多了一行，想寫就寫，年底小莫茶會挑幾句放進手帳\nCtrl+F 浮在右上角，不再把網頁往下推\n擋廣告的清單會自己更新，第一次打開也不會停住\n啟動、設定、主頁編輯、網址列建議，看著彆扭的小地方都改過"
+      }
+    },
     {
       "version": "2.5.7",
       "date": "2026-12-30T01:29:30.428Z",
@@ -395,28 +404,28 @@
   ],
   "files": {
     "setup": {
-      "name": "Mocha-2.5.7-setup.exe",
-      "size": 120889704,
-      "sha256": "28960d07fb3906fa630ab517afcd9f916d62f0434f32562eefe865c8abb9833a",
-      "md5": "30f4307e872f2e3def6c5ebbb9661fbf"
+      "name": "Mocha-2.5.8-setup.exe",
+      "size": 120898846,
+      "sha256": "f3b7d8b270f4cd0d144eb1b30b8244872a02fc63d820d45f1966c6e36c64da07",
+      "md5": "a2cd60d9ef3e1b6eae47386a8576613d"
     },
     "zip": {
-      "name": "Mocha-2.5.7-win-x64.zip",
-      "size": 151355346,
-      "sha256": "9926a49f5c6a89cbd5b7589cb897da7452c6de36fab437fc7d287fb204425502",
-      "md5": "e8f47410deaeeff9435d075c60855692"
+      "name": "Mocha-2.5.8-win-x64.zip",
+      "size": 151370252,
+      "sha256": "1f5af13051b641c48e42e64a4583ac8f6f0f5cc0b8b40f8de5d6348ccc6850cc",
+      "md5": "b199ed39ef1f605d0f9ade4f2cfd0420"
     },
     "appimage": {
-      "name": "Mocha-2.5.7-linux-x86_64.AppImage",
-      "size": 133231526,
-      "sha256": "2d4db95a4991846ea6415d87ed0a3e127c2d793f6f638663dbca968eee5ee42c",
-      "md5": "fbf66cde4d603d8ad4dca7c22cda2821"
+      "name": "Mocha-2.5.8-linux-x86_64.AppImage",
+      "size": 133239807,
+      "sha256": "e6b2065b34f641c83cadcc80b19880fb7b7ea70d591dcebd2c0dfa50e2f1d1a7",
+      "md5": "3a7ebdff483539db053a8451ca77a24a"
     },
     "deb": {
-      "name": "Mocha-2.5.7-linux-amd64.deb",
-      "size": 107038396,
-      "sha256": "8d3e3bf5c68139c84e47f88aebcc61c9018b6de521ad5e74302d661cc052af24",
-      "md5": "eadeb1b2fb8e94879d7395a5aeff7eff"
+      "name": "Mocha-2.5.8-linux-amd64.deb",
+      "size": 107053228,
+      "sha256": "8c0ce49ee6c9b89d906fea817655004538cc4b4678f73023592fe7846a57459d",
+      "md5": "a0262cbf753f25936b723c72aa960565"
     }
   },
   "mirrors": [
